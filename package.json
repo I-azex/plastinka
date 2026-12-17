@@ -1,0 +1,22 @@
+{
+  "name": "plastinka-store",
+  "version": "1.0.0",
+  "type": "module",
+  "private": true,
+  "scripts": {
+    "build": "node build.js",
+    "start": "node server.js",
+    "test": "node test.js",
+    "music": "node music.cjs"
+  },
+  "dependencies": {
+    "@fontsource/montserrat": "^5.2.0",
+    "@fontsource/unbounded": "^5.2.0",
+    "three": "0.187.0"
+  },
+  "devDependencies": {
+    "esbuild": "0.28.2",
+    "playwright": "1.66.0",
+    "prettier": "^3.10.3"
+  }
+}
